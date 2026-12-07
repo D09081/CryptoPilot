@@ -1,6 +1,6 @@
 {
  "cash": 55.0,
- "day": "2026-12-06",
+ "day": "2026-12-07",
  "day_start_equity": 55.0,
  "events": [
   {
@@ -9,7 +9,7 @@
   }
  ],
  "initial_equity": 55.0,
- "last_ts": 1796572800000,
+ "last_ts": 1796601600000,
  "peak": 55.0,
  "pending_entry": null,
  "pos": null,
