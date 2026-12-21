@@ -1,18 +1,34 @@
 {
- "cash": 55.0,
- "day": "2026-12-20",
+ "cash": 51.287672447662175,
+ "day": "2026-12-21",
  "day_start_equity": 55.0,
  "events": [
   {
    "msg": "paper trading started (forward only)",
    "ts": 1794931200000
+  },
+  {
+   "msg": "SIGNAL ETH/USDT: entry at next open",
+   "ts": 1797796800000
+  },
+  {
+   "msg": "ENTER ETH/USDT qty 0.00240502 @ 1542.0325 stop 1431.9956",
+   "ts": 1797811200000
   }
  ],
  "initial_equity": 55.0,
- "last_ts": 1797782400000,
+ "last_ts": 1797811200000,
  "peak": 55.0,
  "pending_entry": null,
- "pos": null,
+ "pos": {
+  "entry": 1542.032471,
+  "entry_ts": 1797811200000,
+  "fee_in": 0.00370861893340442,
+  "pending_exit": false,
+  "qty": 0.00240502,
+  "stop": 1431.9955961154699,
+  "symbol": "ETH/USDT"
+ },
  "source": "binance",
  "strategy": "ema_trend_30_100",
  "trades": []
