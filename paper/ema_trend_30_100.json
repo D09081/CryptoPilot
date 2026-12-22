@@ -1,5 +1,5 @@
 {
- "cash": 51.287672447662175,
+ "cash": 54.83880095889193,
  "day": "2026-12-21",
  "day_start_equity": 55.0,
  "events": [
@@ -14,22 +14,31 @@
   {
    "msg": "ENTER ETH/USDT qty 0.00240502 @ 1542.0325 stop 1431.9956",
    "ts": 1797811200000
+  },
+  {
+   "msg": "EXIT ETH/USDT @ 1478.0265 (signal) pnl -0.1612",
+   "ts": 1797883200000
   }
  ],
  "initial_equity": 55.0,
- "last_ts": 1797854400000,
+ "last_ts": 1797883200000,
  "peak": 55.0,
  "pending_entry": null,
- "pos": {
-  "entry": 1542.032471,
-  "entry_ts": 1797811200000,
-  "fee_in": 0.00370861893340442,
-  "pending_exit": false,
-  "qty": 0.00240502,
-  "stop": 1431.9955961154699,
-  "symbol": "ETH/USDT"
- },
+ "pos": null,
  "source": "binance",
  "strategy": "ema_trend_30_100",
- "trades": []
+ "trades": [
+  {
+   "entry": 1542.032471,
+   "entry_ts": 1797811200000,
+   "exit": 1478.0264590000002,
+   "exit_reason": "signal",
+   "exit_ts": 1797883200000,
+   "fees": 0.0072633021278286,
+   "pnl": -0.16119904110806818,
+   "qty": 0.00240502,
+   "strategy": "ema_trend_30_100",
+   "symbol": "ETH/USDT"
+  }
+ ]
 }
