@@ -1,7 +1,7 @@
 # CryptoPilot: paper trading status
 
 **SIMULATION. No real orders, no real money.** Prices source: binance. Fills, fees (0.10%/side), spread and slippage are simulated assumptions.
-Updated: 2026-12-26 20:03 UTC.
+Updated: 2026-12-26 23:35 UTC.
 
 ## momentum_180
 
