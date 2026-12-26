@@ -1,7 +1,7 @@
 {
  "cash": 51.27998689131786,
- "day": "2026-12-25",
- "day_start_equity": 54.93048710831786,
+ "day": "2026-12-26",
+ "day_start_equity": 54.99669570531786,
  "events": [
   {
    "msg": "paper trading started (forward only)",
@@ -29,7 +29,7 @@
   }
  ],
  "initial_equity": 55.0,
- "last_ts": 1798214400000,
+ "last_ts": 1798243200000,
  "peak": 55.04569147031786,
  "pending_entry": null,
  "pos": {
