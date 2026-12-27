@@ -1,7 +1,7 @@
 # CryptoPilot: paper trading status
 
 **SIMULATION. No real orders, no real money.** Prices source: binance. Fills, fees (0.10%/side), spread and slippage are simulated assumptions.
-Updated: 2026-12-27 15:15 UTC.
+Updated: 2026-12-27 20:33 UTC.
 
 ## momentum_180
 
@@ -9,7 +9,7 @@ Updated: 2026-12-27 15:15 UTC.
 - Position: none (cash)
 - Pending entry: none
 - Closed trades: 0, net +0.0000 USDT, win rate 0%, profit factor 0.00, max drawdown 0.00%
-- Last processed bar: 2026-12-27 08:00 UTC
+- Last processed bar: 2026-12-27 16:00 UTC
 
 Recent events:
 
@@ -21,7 +21,7 @@ Recent events:
 - Position: none (cash)
 - Pending entry: none
 - Closed trades: 0, net +0.0000 USDT, win rate 0%, profit factor 0.00, max drawdown 0.00%
-- Last processed bar: 2026-12-27 08:00 UTC
+- Last processed bar: 2026-12-27 16:00 UTC
 
 Recent events:
 
@@ -29,11 +29,11 @@ Recent events:
 
 ## ema_trend_30_100
 
-- Equity: 55.0184 USDT (start 55.00), change +0.03%
+- Equity: 55.0396 USDT (start 55.00), change +0.07%
 - Position: ETH/USDT qty 0.00233870 entry 1520.1859 stop 1407.1832
 - Pending entry: none
 - Closed trades: 1, net -0.1612 USDT, win rate 0%, profit factor 0.00, max drawdown 0.29%
-- Last processed bar: 2026-12-27 08:00 UTC
+- Last processed bar: 2026-12-27 16:00 UTC
 
 Recent events:
 
@@ -46,11 +46,11 @@ Recent events:
 
 ## momentum_90
 
-- Equity: 54.9660 USDT (start 55.00), change -0.06%
+- Equity: 54.9884 USDT (start 55.00), change -0.02%
 - Position: ETH/USDT qty 0.00246533 entry 1610.6631 stop 1503.6268
 - Pending entry: none
 - Closed trades: 0, net +0.0000 USDT, win rate 0%, profit factor 0.00, max drawdown 0.00%
-- Last processed bar: 2026-12-27 08:00 UTC
+- Last processed bar: 2026-12-27 16:00 UTC
 
 Recent events:
 
